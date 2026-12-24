@@ -1,0 +1,14 @@
+# Vocal Studio dependencies
+# `python run.py`
+
+numpy>=2.0     #numerical python library for working with large arrays of numbers
+scipy>=1.13    #scientific python library built on numpy adds the heavier tools such as signal processing(filters, spectra), interpolation, smoothing, statistics and optimization
+soundfile>=0.12 #read/write file (mp3)
+imageio-ffmpeg>=0.5 #decode any audio/video format
+soxr>=0.3      #high quality resampling
+librosa>=0.10  #pitch tracking, detection, vocal separation
+pedalboard>=0.9 #studio effects: EQ, compressor, reverb, delay, pitch shift, limiter
+pyloudnorm>=0.1 #Loudness for audio mix
+matplotlib>=3.8 #pitch correctness chart
+gradio>=5.0     #webui with settings
+
